@@ -163,7 +163,7 @@ let userCommands = {
         });
     },
 	"img": function() {
-        this.room.emit("image", {
+        this.room.emit("img", {
             guid: this.guid,
             vid: sanitize(Utils.argsString(arguments))
         });
