@@ -23,7 +23,8 @@
                 "unvaporwave": 0,
                 "name": 0,
                 "pope": 3
-                
+                "img": 0,
+                "video": 0
             },
             "room_max": 15,
             "owner": null,
@@ -61,7 +62,9 @@
                 "vaporwave": 0,
                 "unvaporwave": 0,
                 "name": 0,
-                "pope": 3
+                "pope": 3,
+                "img": 0,
+                "video": 0
             },
             "room_max": 300000000000000000000,
             "owner": null,
