@@ -25,7 +25,7 @@
                 "pope": 3
                 
             },
-            "room_max": 16777216,
+            "room_max": 15,
             "owner": null,
             "pitch": {
                 "max": 125,
