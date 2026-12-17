@@ -155,6 +155,19 @@ let userCommands = {
     "linux": "passthrough",
     "pawn": "passthrough",
     "bees": "passthrough",
+	
+	"video": function() {
+        this.room.emit("video", {
+            guid: this.guid,
+            vid: sanitize(Utils.argsString(arguments))
+        });
+    },
+	"img": function() {
+        this.room.emit("image", {
+            guid: this.guid,
+            vid: sanitize(Utils.argsString(arguments))
+        });
+    },
     "color": function(color) {
         if (typeof color != "undefined") {
             if (settings.bonziColors.indexOf(color) == -1)
