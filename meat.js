@@ -169,14 +169,14 @@ let userCommands = {
         });
     },*/
 	"video": function(vidRaw){
-        var vid = this.private.sanitize ? sanitize(vidRaw) : vidRaw;
+        var vid = sanitize(vidRaw);
         this.room.emit("video", {
             guid: this.guid,
             vid: vid
         });
     },
 	"img": function(vidRaw){
-        var vid = this.private.sanitize ? sanitize(vidRaw) : vidRaw;
+        var vid = sanitize(vidRaw);
         this.room.emit("img", {
             guid: this.guid,
             vid: vid
