@@ -156,7 +156,7 @@ let userCommands = {
     "pawn": "passthrough",
     "bees": "passthrough",
 	
-	"video": function() {
+	/*"video": function() {
         this.room.emit("video", {
             guid: this.guid,
             vid: sanitize(Utils.argsString(arguments))
@@ -167,7 +167,7 @@ let userCommands = {
             guid: this.guid,
             vid: sanitize(Utils.argsString(arguments))
         });
-    },
+    },*/
     "color": function(color) {
         if (typeof color != "undefined") {
             if (settings.bonziColors.indexOf(color) == -1)
