@@ -113,7 +113,8 @@
         "redpeedy",
         "peedy",
         "bluepeedy",
-        "frost"
+        "frost",
+        "dadish"
     ],
     "banLength": 1440,
     "port": 3000,
